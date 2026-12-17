@@ -1,2 +1,3 @@
 # Supply-chain-delay-analyzer-
 Dashboard using python and power bi
+The **Supply Chain Delay & Root Cause Analyzer** is a data analytics project designed to analyze delivery delays and identify the major reasons behind them. The project uses Python, SQL, Excel, and Power BI to clean, process, and analyze supply chain data. It helps identify delay patterns, track supplier and transportation performance, and discover the root causes of late deliveries. An interactive Power BI dashboard provides meaningful insights through KPIs, charts, and visualizations, helping businesses make better decisions and improve supply chain efficiency.
